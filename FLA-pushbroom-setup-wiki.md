@@ -1,0 +1,19 @@
+#FLA pushbroom wiki
+
+
+Install flycap (Point Grey's piece of software) to visualize camera: https://www.ptgrey.com/tan/10548.  Flycap will install globally.
+
+To run flycap:
+
+```
+flycap
+```
+
+Make sure the camera comes up as USB 3.0.  If it comes up as USB 2.0, unplug and plug back in.
+
+To adjust parameters in flycap, go to the settings tab (the gear up in the icon menu) and adjust.  Adjusting these will only be temporary, but allows you to tune them and see results.
+
+Can save permanent camera settings by going into the advanced camera settings tab (on the left, in the settings window).
+
+
+
