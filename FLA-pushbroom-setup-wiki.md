@@ -33,11 +33,44 @@ make
 
 The SaveImageToAviEx worked well.
 
-We are hung up on two cameras.  This issue might be helpful https://github.com/ros-drivers/pointgrey_camera_driver/issues/8
+We were hung up on two cameras.  This issue might be helpful https://github.com/ros-drivers/pointgrey_camera_driver/issues/8
+
+This was also helpful: https://github.com/KumarRobotics/flea3/blob/master/README.md
+
+To get two cameras to work, we did the following.  First edit the file `/etc/default/grub`, for example by:
+
+```
+sudo subl /etc/default/grub
+```
+
+And change the line 
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
+```
+
+to
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="quiet splash usbcore.usbfs_memory_mb=1024"
+```
+
+And then run
+
+```
+sudo update-grub
+```
+
+Then reboot Linux.  To ensure that it has actually changed, try:
+
+```
+cat /sys/module/usbcore/parameters/usbfs_memory_mb
+```
+
+And check that it has changed to `1024`
 
 
-https://github.com/KumarRobotics/flea3/blob/master/README.md
-
+No idea why, but sometimes the first frame that is captured has a splitting issue.  Run the camera capture again, and hopefully it works fine.
 
 
 
