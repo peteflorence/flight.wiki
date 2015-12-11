@@ -72,5 +72,26 @@ And check that it has changed to `1024`
 
 No idea why, but sometimes the first frame that is captured has a splitting issue.  Run the camera capture again, and hopefully it works fine.
 
+## Calibration
+
+Use AprilCal for intrinsics
+
+Use OpenCV for extrinsics
+
+### AprilCal
+
+Installation instructions: https://april.eecs.umich.edu/wiki/index.php/Download_and_Installation
+
+### OpenCV
+
+Actually just use OpenCV
+
+For intrinsic cal:
+
+```
+./opencv-calibrate -c deltawing-stereo-odroid-cam3.conf 
+```
+
+
 
 
