@@ -33,6 +33,8 @@ make
 
 The SaveImageToAviEx worked well.
 
+We are hung up on two cameras.  This issue might be helpful https://github.com/ros-drivers/pointgrey_camera_driver/issues/8
+
 
 
 
